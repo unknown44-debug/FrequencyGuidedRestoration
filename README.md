@@ -1,5 +1,8 @@
 # FrequencyGuidedRestoration
 <p align="center">
+  <a href="https://doi.org/10.1016/j.neucom.2026.135908">
+    <img src="https://img.shields.io/badge/DOI-10.1016%2Fj.neucom.2026.135908-blue" alt="DOI">
+  </a>
   <a href="https://www.sciencedirect.com/journal/neurocomputing">
     <img src="https://img.shields.io/badge/Neurocomputing-Accepted-brightgreen" alt="Neurocomputing Accepted">
   </a>
@@ -11,6 +14,10 @@
 
 <p align="center">
   <strong>Accepted by <em>Neurocomputing</em></strong>
+</p>
+
+<p align="center">
+  <a href="https://doi.org/10.1016/j.neucom.2026.135908">Paper</a>
 </p>
 
 Frequency-guided multi-range video restoration built on
