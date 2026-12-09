@@ -1,4 +1,17 @@
 # FrequencyGuidedRestoration
+<p align="center">
+  <a href="https://www.sciencedirect.com/journal/neurocomputing">
+    <img src="https://img.shields.io/badge/Neurocomputing-Accepted-brightgreen" alt="Neurocomputing Accepted">
+  </a>
+  <a href="https://pytorch.org/">
+    <img src="https://img.shields.io/badge/Code-PyTorch-ee4c2c?logo=pytorch&logoColor=white" alt="Code PyTorch">
+  </a>
+  <img src="https://img.shields.io/badge/Task-Video%20Restoration-blue" alt="Task Video Restoration">
+</p>
+
+<p align="center">
+  <strong>Accepted by <em>Neurocomputing</em></strong>
+</p>
 
 Frequency-guided multi-range video restoration built on
 [BasicSR](https://github.com/XPixelGroup/BasicSR). The repository contains the
